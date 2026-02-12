@@ -1,5 +1,5 @@
- 
-
+This account is used for personal projects. My active contributions are on my work account:  
+**[Work GitHub – itusharsingh](https://github.com/itusharsingh)**
 
 
 <div align="center">
